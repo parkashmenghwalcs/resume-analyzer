@@ -1,0 +1,13 @@
+[Data Scientist]
+python
+machine learning
+pandas
+numpy
+sql
+
+[Web Developer]
+html
+css
+javascript
+react
+node
